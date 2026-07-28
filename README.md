@@ -3,20 +3,11 @@
 I'm a **Mobile Engineer** focused on building clean, fast, and scalable applications with **React Native**.  
 I love crafting smooth user experiences for mobile platforms.
 
----
-
-
-
-## 🚧 Currently Learning- 
-
-Kotlin Multiplatform and exploring Amazon VegaOS
 
 ## 🚧 Currently Exploring - 
 
--- Detour from Software Mansion
--- Observe from Expo
--- Pulsar from Software Mansion
--- Redraw from William Candillion
+-- Terminal OS Platforms
+
 
 ## 🚧 Most Challenging Feature - 
 -- A mini Game engine in React Native using Webviews
