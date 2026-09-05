@@ -8,6 +8,11 @@ I love crafting smooth user experiences for mobile platforms.
 
 -- Terminal OS Platforms
 
+## 🚧 Delving Into -
+
+-- Native Android Development ( Kotlin )
+-- Native iOS Development ( Swift )
+
 
 ## 🚧 Most Challenging Feature - 
 -- A mini Game engine in React Native using Webviews
