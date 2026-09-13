@@ -1,6 +1,6 @@
 # 👋 Hello, I'm Okikiola Omotosho
 
-I'm a **Mobile Engineer** focused on building clean, fast, and scalable applications with **React Native**.  
+I'm a **Mobile Engineer** focused on building clean, fast, and scalable applications with **React Native, SwiftUI and Kotlin**.  
 I love crafting smooth user experiences for mobile platforms.
 
 
@@ -9,9 +9,7 @@ I love crafting smooth user experiences for mobile platforms.
 -- Terminal OS Platforms
 
 ## 🚧 Delving Into -
-
--- Native Android Development ( Kotlin )
--- Native iOS Development ( Swift )
+Kotlin MultiPlatform
 
 
 ## 🚧 Most Challenging Feature - 
