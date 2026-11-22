@@ -9,7 +9,7 @@ I love crafting smooth user experiences for mobile platforms.
 -- Terminal OS Platforms
 
 ## 🚧 Delving Into -
-Kotlin MultiPlatform
+Expo Exact, Native Shell (NSH) using Rust and Kotlin MultiPlatform
 
 
 ## 🚧 Most Challenging Feature - 
@@ -19,9 +19,9 @@ Kotlin MultiPlatform
 ## 🚧 Native features embedded into applications i have built- 
 
 - WidgetKit -- for Live Widgets
-- Expo Module Core for Custom Vibration Haptics
-- Expo-Apple-Targets -- For Live Activities
-- StoreKit - To test Revenuecat payment integration when the payment info is still in review on App Store
+- expo-module-core for Custom Vibration Haptics written in Swift bridge it on
+- expo-apple-targets -- For Live Activities
+- StoreKit - Testing Revenuecat payment integration on sandbox
 
 ---
 
