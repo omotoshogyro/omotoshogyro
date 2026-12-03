@@ -9,7 +9,7 @@ I love crafting smooth user experiences for mobile platforms.
 -- Terminal OS Platforms
 
 ## 🚧 Delving Into -
-Expo Exact, Native Shell (NSH) using Rust and Kotlin MultiPlatform
+Nitro UI, Expo Exact, Native Shell (NSH) using Rust
 
 
 ## 🚧 Most Challenging Feature - 
