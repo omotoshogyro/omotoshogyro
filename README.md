@@ -8,8 +8,8 @@ I love crafting smooth user experiences for mobile platforms.
 
 -- Terminal OS Platforms
 
-## 🚧 Delving Into -
-Nitro UI, Expo Exact, Native Shell (NSH) using Rust
+## 🚧 Experimenting with -
+NitroUI, Expo Exact, Native Shell (NSH) using Rust
 
 
 ## 🚧 Most Challenging Feature - 
@@ -18,10 +18,10 @@ Nitro UI, Expo Exact, Native Shell (NSH) using Rust
 
 ## 🚧 Native features embedded into applications i have built- 
 
-- WidgetKit -- for Live Widgets
-- expo-module-core for Custom Vibration Haptics written in Swift bridge it on
-- expo-apple-targets -- For Live Activities
-- StoreKit - Testing Revenuecat payment integration on sandbox
+- WidgetKit -- Live Widgets
+- expo-module-core -- Custom Vibration Haptics written in Swift bridge
+- expo-apple-targets -- Live Activities
+- StoreKit -- Testing Revenuecat payment integration on sandbox
 
 ---
 
